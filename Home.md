@@ -3,5 +3,8 @@
 
 |Nombre                  |Correo                      |
 |------------------------|----------------------------|
-|Luis Solier Sajami      | l.solier@uniandes.edu.co   |
-|Carlos Felipe Peña Gómez| cf.pena1138@uniandes.edu.co|
+|Andrés Cardenas|ac.cardenasc1@uniandes.edu.co    |
+|Andrés Romero|af.romerob1@uniandes.edu.co |
+|Daniel Erazo|j.erao@uniandes.edu.co |
+|Francisco Robles| f.roblesl.@uniandes.edu.co|
+|Luis Solier|l.solier@uniandes.edu.co |
