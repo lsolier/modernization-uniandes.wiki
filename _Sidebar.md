@@ -18,10 +18,6 @@
   * [HU016 Visualizar una Pantalla Principal](HU016-Visualizar-una-Pantalla-Principal)
   * [HU018 Consultar Lista de Actividades](HU018-Consultar-Lista-de-Actividades)
 ------------
-#### Flujo de trabajo
-
-* [Flujo de trabajo](Flujo-de-trabajo)
-------------
 #### Glosario
 
 * [Glosario](Glosario)
