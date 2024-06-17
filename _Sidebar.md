@@ -1,15 +1,4 @@
-#### Modelo Conceptual
-* [Modelo Conceptual Luis](Modelo-conceptual-Luis)
-* [Modelo Conceptual Felipe](Modelo-Conceptual---Felipe-Peña-Gómez)
-* [Modelo Conceptual Unificado](Modelo-Conceptual-Unificado)
-* [Modelo de Clases](Modelo-de-Clases)
-------------
-#### Retrospectiva
-* [Retrospectiva Final](restrospectiva)
-------------
 #### Historias de usuario
-* [Historias de Usuario Luis](Historias-de-Usuario-Luis)
-* [Historias de Usuario Felipe](Historias-de-Usuario-Felipe)
 * [Listado de Historias de Usuario](Listado-Historias-de-Usuario-Unificado)
   * [HU001 Crear nueva actividad](HU001-Crear-nueva-actividad)
   * [HU002 Consultar actividad](HU002-Consultar-actividad)
